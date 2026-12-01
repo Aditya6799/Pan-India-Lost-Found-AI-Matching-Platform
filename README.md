@@ -403,4 +403,5 @@ npm run build
 ---
 
 ## 19. License & Academic Attribution
-Developed as an advanced capstone project demonstrating fullstack cloud engineering, artificial intelligence integration, and public service digital infrastructure. Built for India with ❤️.
+Developed this project demonstrating fullstack cloud engineering, artificial intelligence integration, and public service digital infrastructure. Built for India with ❤️.
+
